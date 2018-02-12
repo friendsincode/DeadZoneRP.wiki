@@ -8,3 +8,11 @@ inventory menu(not in vehicle)
 
 
 ![](https://cdn.discordapp.com/attachments/411919817264594946/412470844888186881/unknown.png)
+
+
+inventory menu(in a  vevicle)
+
+
+![](https://cdn.discordapp.com/attachments/411919817264594946/412471596973031424/unknown.png)
+
+
