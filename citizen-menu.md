@@ -16,3 +16,13 @@ inventory menu(in a  vevicle)
 ![](https://cdn.discordapp.com/attachments/411919817264594946/412471596973031424/unknown.png)
 
 
+transfer items into vehicle menu
+
+
+![](https://cdn.discordapp.com/attachments/411919817264594946/412472426866409482/unknown.png)
+
+
+properties menu
+
+
+![](https://cdn.discordapp.com/attachments/411919817264594946/412472796279472128/unknown.png)
