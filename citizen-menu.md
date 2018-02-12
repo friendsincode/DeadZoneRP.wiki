@@ -26,3 +26,9 @@ properties menu
 
 
 ![](https://cdn.discordapp.com/attachments/411919817264594946/412472796279472128/unknown.png)
+
+
+Garages menu
+
+
+![](https://cdn.discordapp.com/attachments/411919817264594946/412473297138352129/unknown.png)
