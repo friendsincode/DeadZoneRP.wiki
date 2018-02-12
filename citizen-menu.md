@@ -32,3 +32,9 @@ Garages menu
 
 
 ![](https://cdn.discordapp.com/attachments/411919817264594946/412473297138352129/unknown.png)
+
+
+manage garages menu
+you can "drag and drop" the vehicle to and from your garages
+
+![](https://cdn.discordapp.com/attachments/411919817264594946/412473919761678336/unknown.png)
